@@ -23,7 +23,17 @@ actually prints. Both were watched refusing a plant; see the SD-05 block.
 
 ---
 
-## Shipped state — v0.16.4
+## Shipped state — v0.16.5
+
+Candidate source, 2026-12-02 (owner order relayed by the Fabric CEO). Publication is read on the release
+run and the registry, not here.
+
+| REQ | What changes | Evidence | Status |
+|---|---|---|---|
+| XL-1 | README's link to @sshlg93 points at `https://x.com/sshlg93`, not `x.com/intent/follow`; the visible text is unchanged (owner order of 2026-12-02, relayed by the Fabric CEO) | `git grep -n intent/follow` prints nothing | implemented |
+| Gate | Required candidate validator line | `OK: sheleg-dev structurally valid (28 checks, 7 skill(s), v0.16.5)` | observed: `npm run test:all` exit 0 on candidate source |
+
+## Shipped in v0.16.4
 
 Candidate source, 2026-11-11 (family audit fixes S1 to S7). Publication is read on the release
 run and the registry, not here.

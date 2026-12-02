@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Pack | `sheleg-dev` |
-| Version | `0.16.4` |
+| Version | `0.16.5` |
 | Skills | `stripe-billing`, `crypto-payments`, `error-tracking`, `ad-tracking`, `google-signin`, `google-auth`, `frontend-performance` |
 | License | MIT |
 | Source | https://github.com/ssheleg/sheleg-dev |

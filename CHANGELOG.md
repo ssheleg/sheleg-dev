@@ -1,3 +1,9 @@
+## v0.16.5 (2026-12-02): the X link opens the profile, not the follow dialog
+
+- **README's link to @sshlg93 is the profile itself.** It pointed at `x.com/intent/follow`, which
+  opens X's follow dialog instead of the profile; it now points at https://x.com/sshlg93, with the
+  visible text unchanged. Owner order of 2026-12-02, relayed by the Fabric CEO. Nothing else changes.
+
 ## v0.16.4: audit fixes (2026-11-11)
 
 - **Stripe API pin moves to `2026-10-28.endive`.** The newest GA version in Stripe's changelog and
