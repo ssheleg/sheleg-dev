@@ -23,7 +23,17 @@ actually prints. Both were watched refusing a plant; see the SD-05 block.
 
 ---
 
-## Shipped state — v0.16.5
+## Shipped state — v0.16.6
+
+Candidate source, 2026-12-04 (order 72185b98, the family's English-docs row). Publication is read on the release
+run and the registry, not here.
+
+| REQ | What changes | Evidence | Status |
+|---|---|---|---|
+| ED-1 | The living system documents are English; a new Russian system line fails the pre-commit hook and the nightly `validate` | `python3 tools/lang/cyrillic_scan.py check .` exit 0 (fabric-workspace counted 34 living lines on 2026-12-03) | observed: exit 0 on candidate source |
+| Gate | Required candidate validator line | `OK: sheleg-dev structurally valid (28 checks, 7 skill(s), v0.16.6)` | observed: `python3 test/validate.py` on candidate source |
+
+## Shipped in v0.16.5
 
 Candidate source, 2026-12-02 (owner order relayed by the Fabric CEO). Publication is read on the release
 run and the registry, not here.
